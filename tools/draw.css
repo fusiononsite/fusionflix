@@ -1,0 +1,36 @@
+        .svg-line { fill: none; stroke: #000; stroke-width: 0.5; stroke-linecap: round; stroke-linejoin: round; }
+        .svg-line-thick { fill: none; stroke: #000; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+        .svg-grid { fill: none; stroke: #000; stroke-width: 0.25; opacity: 0.3; }
+        .svg-accent { fill: #437cff; }
+        .svg-accent-stroke { fill: none; stroke: #437cff; stroke-width: 1; }
+        .svg-shape { fill: #000; }
+        .svg-shape-light { fill: #e5e5e5; }
+
+        /* --- ANIMATION SYSTEM --- */
+        .anim-draw { stroke-dasharray: 1000; stroke-dashoffset: 1000; transition: stroke-dashoffset 0s; }
+        .anim-pulse { transform-origin: center; transform: scale(1); transition: transform 0s; }
+        .anim-fade { opacity: 0; transition: opacity 0s; }
+        .anim-scale-up { transform-origin: center; transform: scale(0.5); opacity: 0.5; transition: all 0s; }
+        .anim-slide-x { transform: translateX(-10px); opacity: 0; transition: all 0s; }
+        .anim-slide-y { transform: translateY(10px); opacity: 0; transition: all 0s; }
+        .anim-rotate { transform-origin: center; transform: rotate(0deg); transition: transform 0s; }
+
+        .is-animating .anim-draw { animation: drawLine 2s cubic-bezier(0.25, 1, 0.5, 1) forwards; }
+        .is-animating .anim-pulse { animation: pulseHeart 1.5s ease-in-out infinite alternate; }
+        .is-animating .anim-fade { animation: fadeIn 1.5s ease-out forwards; }
+        .is-animating .anim-scale-up { animation: scaleUp 1.5s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+        .is-animating .anim-slide-x { animation: slideX 1.5s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+        .is-animating .anim-slide-y { animation: slideY 1.5s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+        .is-animating .anim-rotate { animation: rotateObj 3s linear infinite; }
+
+        .is-animating .d-1 { animation-delay: 0.3s; }
+        .is-animating .d-2 { animation-delay: 0.6s; }
+        .is-animating .d-3 { animation-delay: 0.9s; }
+
+        @keyframes drawLine { to { stroke-dashoffset: 0; } }
+        @keyframes pulseHeart { 0% { transform: scale(1); opacity: 0.8; } 100% { transform: scale(1.5); opacity: 1; } }
+        @keyframes fadeIn { to { opacity: 1; } }
+        @keyframes scaleUp { to { transform: scale(1); opacity: 1; } }
+        @keyframes slideX { to { transform: translateX(0); opacity: 1; } }
+        @keyframes slideY { to { transform: translateY(0); opacity: 1; } }
+        @keyframes rotateObj { to { transform: rotate(360deg); } }

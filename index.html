@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FusionFlix — Filmmaking with Dhruv Sharma</title>
+<meta name="description" content="Watch film breakdowns, original short films and Film Skool for Kids. Plan your next shoot with free filmmaking tools by Dhruv Sharma.">
+<meta name="theme-color" content="#070a10"><link rel="icon" href="assets/logo.webp"><link rel="preload" href="assets/hero.webp" as="image"><link rel="stylesheet" href="style.css">
+<script src="catalog.js" defer></script><script src="app.js" defer></script></head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="#home"><span class="logo"></span>FusionFlix</a>
+<nav id="nav"><a href="#home" class="active">Home</a><a href="#videos">Videos</a><a href="#skool">Film Skool</a><a href="#films">Short Films</a><a href="#tools">Tools</a><a href="#about">About</a><a class="small-nav" href="#shorts">Shorts</a><a class="small-nav" href="#partner">Work with me</a></nav>
+<div class="actions"><button class="icon" id="search" aria-label="Search videos and tools" data-i="search"></button><a class="btn border" href="#partner"><i data-i="case"></i>Work with me</a><button class="icon" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav" id="menu" data-i="menu"></button></div>
+</div></header>
+<main>
+<section id="home">
+<div class="wrap intro">
+<div class="byline">By Dhruv Sharma</div>
+<h1>Learn the art of<br><span>filmmaking.</span></h1>
+<p>Explore film breakdowns, original short films and free tools to bring your own stories to life.</p>
+<div class="ctas"><a href="#videos" class="btn primary"><i data-i="play"></i>Watch videos</a><a href="#tools" class="btn border"><i data-i="grid"></i>Explore tools</a></div>
+</div>
+</section>
+<section class="wrap area" id="videos">
+<div class="row"><h2>Video library</h2><button id="view" class="plain">View all videos</button></div>
+<div class="filters" id="filters" aria-label="Filter videos"></div>
+<div class="cards" id="results"></div><p id="feedback" role="status" class="sr"></p>
+</section>
+<section class="wrap area" id="skool">
+<div class="byline" style="margin-bottom:12px">A FusionFlix course</div><div class="row"><h2>Film Skool <span>for Kids</span></h2><span class="muted">4 episodes · Hinglish</span></div>
+<p class="sub">Start with how pictures move, then take control of the camera. Try the labs alongside each lesson.</p>
+<div id="course" class="cards"></div></section>
+<section class="wrap area" id="films">
+<h2>Original short films</h2>
+<div class="cards pair" id="originals"></div></section>
+<section class="wrap area" id="shorts">
+<div class="row"><h2>Shorts</h2><button id="moreShorts" class="plain">View all Shorts</button></div>
+<div class="cards vertical" id="reels"></div></section>
+<section class="wrap area" id="tools">
+<h2>Filmmaking tools</h2><p class="sub">Write your story, plan the shoot and practise camera techniques. All seven tools are free.</p>
+<div id="kits"></div></section>
+<section class="wrap area about" id="about">
+<img src="assets/dhruv.jpg" alt="Dhruv Sharma" loading="lazy" width="400" height="440">
+<div><div class="byline">Behind FusionFlix</div><h2>I’m Dhruv Sharma.</h2>
+<p>I’m a self-taught filmmaker and editor based in Indore, India. I started by editing videos. Now I write and direct short films, and I played Reyansh in <em>I’m Here</em>.</p>
+<p>My favourite part of making a film happens before the camera rolls. I draw the shots, work out where the actors will stand and ask what each frame needs to tell you. FusionFlix is where I share that process in Hinglish.</p>
+<div class="ctas"><a class="btn border" href="https://www.youtube.com/@fusiononyoutube" target="_blank" rel="noopener"><i data-i="youtube"></i>YouTube</a><a class="btn border" href="https://www.instagram.com/fusiononinsta/" target="_blank" rel="noopener"><i data-i="insta"></i>Instagram</a></div></div></section>
+<section id="partner" class="area"><div class="wrap collaboration">
+<div><div class="byline">Sponsorships</div><h2>Work with me</h2>
+<p>Have a camera, app or creative tool for filmmakers? Let’s show it in a real shoot, an editing tutorial or a short demo.</p>
+<a class="btn primary" href="mailto:buisness.fusionflix@gmail.com?subject=FusionFlix%20partnership&amp;body=Brand%20and%20product%3A%20%0ACampaign%20idea%3A%20%0ATimeline%3A%20%0ABudget%3A%20"><i data-i="mail"></i>Discuss a sponsorship</a>
+<button class="plain email" id="copy">buisness.fusionflix@gmail.com <i data-i="copy"></i></button><span role="status" id="copied"></span></div>
+<div class="figures"><a target="_blank" rel="noopener" href="https://www.youtube.com/@fusiononyoutube"><i data-i="youtube"></i>YouTube <small>29 Dec 2026</small></a>
+<div class="counts"><div><strong>4.25K</strong>Subscribers</div><div><strong>726,279</strong>Total views</div><div><strong>83</strong>Uploads</div></div>
+<a target="_blank" rel="noopener" href="https://www.instagram.com/fusiononinsta/"><i data-i="insta"></i>Instagram <small id="igdate">5 Dec 2026</small></a>
+<div class="counts" id="igcounts"><div><strong>2K</strong>Follower milestone</div><div><strong>@fusiononinsta</strong>Instagram handle</div></div></div>
+</div></section>
+</main>
+<footer><div class="wrap row"><a class="brand" href="#home"><span class="logo"></span>FusionFlix</a><small>© 2026 Dhruv Sharma</small><a href="#home">Back to top</a></div></footer>
+<dialog id="finder" aria-label="Search FusionFlix"><div class="row"><i data-i="search"></i><input type="search" id="query" aria-label="Search videos and tools" placeholder="Search videos and tools…" maxlength="100"><button class="icon close" aria-label="Close search" data-i="close"></button></div><div id="matches"></div></dialog>
+<dialog id="player" aria-label="Video player"><div class="row"><strong id="now"></strong><button class="icon close" aria-label="Close video" data-i="close"></button></div><div id="screen"></div><div class="row" id="watchLinks"></div></dialog>
+</body></html>
